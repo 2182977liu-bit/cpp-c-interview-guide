@@ -100,7 +100,7 @@ C语言基础 → C++面向对象 → C++进阶 ─┐
 |------|------|----------|------|
 | 6.1 | [TCP/IP 基础](docs/06-network/01-tcp-ip/README.md) | 三次握手四次挥手、状态机、TIME_WAIT、粘包 | ✅ |
 | 6.2 | [Socket 编程](docs/06-network/02-socket/README.md) | 阻塞/非阻塞、Reactor/Proactor、epoll 原理 | ✅ |
-| 6.3 | HTTP 与 HTTPS | 报文结构、缓存、长连接、TLS 握手 | 🚧 |
+| 6.3 | [HTTP 与 HTTPS](docs/06-network/03-http/README.md) | 报文结构、缓存、长连接、TLS 握手 | ✅ |
 | 6.4 | 网络排障 | tcpdump、ss、抓包分析、常见超时定位 | 🚧 |
 
 ### 第七部分：数据库
