@@ -109,7 +109,7 @@ C语言基础 → C++面向对象 → C++进阶 ─┐
 |------|------|----------|------|
 | 7.1 | [MySQL 索引与事务](docs/07-database/01-index-transaction/README.md) | B+ 树、聚簇索引、MVCC、隔离级别 | ✅ |
 | 7.2 | [Redis](docs/07-database/02-redis/README.md) | 数据结构、持久化、缓存穿透/击穿/雪崩 | ✅ |
-| 7.3 | SQL 优化 | 执行计划、慢查询、分库分表 | 🚧 |
+| 7.3 | [SQL 优化](docs/07-database/03-sql-optimization/README.md) | 执行计划、慢查询、分库分表 | ✅ |
 
 ### 第八部分：工程与系统设计
 
