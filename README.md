@@ -117,7 +117,7 @@ C语言基础 → C++面向对象 → C++进阶 ─┐
 |------|------|----------|------|
 | 8.1 | [设计模式](docs/08-engineering/01-design-patterns/README.md) | 单例、工厂、观察者、RAII 惯用法 | ✅ |
 | 8.2 | [高并发系统](docs/08-engineering/02-high-concurrency/README.md) | 限流、降级、幂等、一致性哈希 | ✅ |
-| 8.3 | 调试与性能分析 | gdb、perf、valgrind、火焰图 | 🚧 |
+| 8.3 | [调试与性能分析](docs/08-engineering/03-debugging-profiling/README.md) | gdb、perf、valgrind、火焰图 | ✅ |
 
 > ✅ = 已完成 | 🚧 = 编写中 | ⏳ = 计划中
 
